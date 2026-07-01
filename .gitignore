@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.keras
+*.h5
+*.log
+*.csv
+.DS_Store
